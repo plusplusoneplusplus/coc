@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "signIn": { "type": "azure-cli", "resources": ["https://devcenter.azure.com", "https://management.azure.com"] },
+  "hosts": ["*.devcenter.azure.com", "management.azure.com"],
+  "toolGroups": [
+    { "title": "List dev boxes and get their links", "tools": ["list_dev_boxes", "get_dev_box_links"], "on": true },
+    { "title": "Start, stop and restart", "tools": ["start_dev_box", "stop_dev_box", "restart_dev_box"], "on": true }
+  ]
+}

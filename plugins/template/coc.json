@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "signIn": { "type": "none" },
+  "hosts": [],
+  "toolGroups": [{ "title": "Say hello", "tools": ["hello"], "on": true }]
+}
