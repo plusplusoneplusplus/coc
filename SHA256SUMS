@@ -1,0 +1,11 @@
+28e9e72c6e29beeb9b841e9cd625f43597b7aba7cda2fb1d755ced1efb317588  darwin-arm64/coc-native.darwin-arm64.node
+aadd96edfb794ad5e59da6149d5a71b28ec63dbde0d130db8677e3f7ba310bf7  darwin-arm64/coc-server.darwin-arm64
+827b672b7bfba4111cc5f1465e9cc8b93e18853c21e780547678f51f07e5489c  darwin-arm64/coc-symbols-lsp.darwin-arm64
+9b552f8244c25505c40e4172d98ab051b06888a1c09b053abd6cf17a68756b9b  darwin-arm64/skiff.darwin-arm64
+6ca4718d70ee5bd736edc1ff51bf3069009a8668324a4e6c2b191dd9216cbf8a  linux-arm64-gnu/coc-native.linux-arm64-gnu.node
+5218266fab9a4ac221c842a0368aaec6fde03fdd5969e7349e3cebffb0fab1d6  linux-arm64-gnu/coc-server.linux-arm64-gnu
+942494cfaf5aa72275e4631449049d21cb6abf9aa74c869bf3c1f8158f7beb4d  linux-arm64-gnu/coc-symbols-lsp.linux-arm64-gnu
+3f2f309748c056cc924b400589b80e120bffd0012e323171625ffb09a8373d06  win32-x64-msvc/coc-native.win32-x64-msvc.node
+5f1c7963cfd3551d1c8327bc5ba74356142d17c5be2566440034db389c538c6a  win32-x64-msvc/coc-server.win32-x64-msvc.exe
+adf8decb0642340547f40fb716e4c8089e131fb8702075b70db555b5876bcc0f  win32-x64-msvc/coc-symbols-lsp.win32-x64-msvc.exe
+8360856bc89dd44cf0144f890da491959bad2ed82b1042d602a5e6179249a6f8  win32-x64-msvc/skiff.win32-x64-msvc.exe
