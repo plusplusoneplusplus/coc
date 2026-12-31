@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "dev-box": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/server.mjs"],
+      "env": { "DEV_CENTER": "${user_config.dev_center}" }
+    }
+  }
+}

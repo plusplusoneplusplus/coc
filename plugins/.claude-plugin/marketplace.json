@@ -1,0 +1,38 @@
+{
+  "name": "coc-plugins",
+  "owner": { "name": "CoC" },
+  "description": "Plugins that CoC connects to their service itself",
+  "plugins": [
+    {
+      "name": "workiq",
+      "displayName": "Work IQ",
+      "description": "Mail, calendar, Teams, files and people from Microsoft 365. Needs a work account; an admin turns it on once, and Microsoft bills your organization for each call.",
+      "author": { "name": "Microsoft" },
+      "homepage": "https://github.com/microsoft/work-iq",
+      "category": "productivity",
+      "source": { "source": "git-subdir", "url": "https://github.com/microsoft/work-iq", "path": "plugins/workiq" },
+      "coc": {
+        "version": 1,
+        "signIn": { "type": "microsoft" },
+        "hosts": ["workiq.svc.cloud.microsoft"],
+        "toolGroups": [
+          {
+            "title": "Read mail, calendar, Teams, files and people",
+            "tools": ["fetch", "fetch_blob", "call_function", "retrieve", "list_agents", "get_schema", "search_paths"],
+            "on": true
+          },
+          { "title": "Send, create, change and delete", "tools": ["create_entity", "update_entity", "delete_entity", "do_action"] },
+          { "title": "Ask Microsoft 365 Copilot (costs more per call)", "tools": ["ask"] }
+        ]
+      }
+    },
+    {
+      "name": "dev-box",
+      "displayName": "Microsoft Dev Box",
+      "description": "See, open, start, stop and restart your dev boxes. Uses the account you have in the Azure CLI.",
+      "author": { "name": "CoC" },
+      "category": "development",
+      "source": "./dev-box"
+    }
+  ]
+}

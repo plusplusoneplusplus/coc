@@ -1,0 +1,15 @@
+{
+  "name": "dev-box",
+  "displayName": "Microsoft Dev Box",
+  "version": "1.0.0",
+  "description": "See, open, start, stop and restart your dev boxes.",
+  "author": { "name": "CoC" },
+  "userConfig": {
+    "dev_center": {
+      "type": "string",
+      "title": "Dev center address",
+      "description": "Such as https://<id>-contoso.westeurope.devcenter.azure.com. Leave it empty to look your dev centers up in Azure.",
+      "default": ""
+    }
+  }
+}

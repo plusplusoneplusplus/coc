@@ -1,0 +1,11 @@
+{
+  "name": "my-plugin",
+  "displayName": "My plugin",
+  "version": "0.1.0",
+  "description": "What it does, in one sentence.",
+  "author": { "name": "You" },
+  "userConfig": {
+    "greeting": { "type": "string", "title": "Greeting", "description": "What the plugin says first.", "required": true },
+    "api_key": { "type": "string", "title": "API key", "sensitive": true }
+  }
+}
